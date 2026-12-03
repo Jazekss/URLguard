@@ -1,6 +1,6 @@
 # URLguard statistika
 
-Atjaunināts: 2026-12-01 23:05 UTC · automātiski katru dienu.
+Atjaunināts: 2026-12-03 04:14 UTC · automātiski katru dienu.
 
 Skaitļi ir tikai no lietotājiem, kuri **paši piekrituši** anonīmai statistikai ([kas tiek sūtīts](PRIVACY.md)),
 tāpēc īstais aizsargāto gadījumu skaits ir lielāks.
