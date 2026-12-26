@@ -1,0 +1,8 @@
+# Baltijas domēni, kas ir tikai vienā publiskā krāpnieku sarakstā (bieži – sen uzlauztas likumīgas lapas).
+# Pārbaudiet ar roku; ja tiešām krāpnieki – ziņojiet (URLguard "Ziņot"), lai tie nonāk bloķēto sarakstā.
+biblijakalba.lt
+granuliniai.lt
+inx.lv
+linulade.lv
+meiliunai.lt
+shorten.ee
