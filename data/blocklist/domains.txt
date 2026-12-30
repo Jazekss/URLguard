@@ -5,3 +5,4 @@
 phishing-test.urlguard.invalid
 urlguard-test.invalid  # #2
 mangaleadnetwork.pics  # #9
+clickmediapanda.bond  # #10
