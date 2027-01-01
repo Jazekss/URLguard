@@ -1,6 +1,6 @@
 # URLguard statistika
 
-Atjaunināts: 2026-12-31 12:41 UTC · automātiski katru dienu.
+Atjaunināts: 2027-01-01 13:08 UTC · automātiski katru dienu.
 
 Skaitļi ir tikai no lietotājiem, kuri **paši piekrituši** anonīmai statistikai ([kas tiek sūtīts](PRIVACY.md)),
 tāpēc īstais aizsargāto gadījumu skaits ir lielāks.
@@ -11,7 +11,7 @@ tāpēc īstais aizsargāto gadījumu skaits ir lielāks.
 |---|---:|
 | 🛑 Bloķētas bīstamās lapas | **5** |
 | ⚠️ Brīdinājumi par aizdomīgām lapām | 9 |
-| 🔎 Krāpnieku saites meklētājā (atzīmētas + paslēptas) | 99 |
+| 🔎 Krāpnieku saites meklētājā (atzīmētas + paslēptas) | 111 |
 | 📨 Lietotāju ziņojumi | 7 |
 
 ## Pēdējās 30 dienas
@@ -20,7 +20,7 @@ tāpēc īstais aizsargāto gadījumu skaits ir lielāks.
 |---|---:|
 | Bloķētas lapas | 2 |
 | Brīdinājumi | 3 |
-| Krāpnieku saites meklētājā | 84 |
+| Krāpnieku saites meklētājā | 96 |
 | Ziņojumi | 2 |
 | Vidēji aktīvo paplašinājumu dienā (ar statistiku) | 2 |
 
